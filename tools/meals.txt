@@ -1,0 +1,582 @@
+# name ; other ways people say it ; one serving ; what is in it, grams as eaten ; other measures in grams (x = one piece) ; ideas: b breakfast, m main, s snack
+Egg ; eggs, boiled egg, hard boiled egg, whole egg, poached egg ; 1 large egg ; egg 50 ; ; s
+Fried egg ; eggs fried, over easy egg, sunny side up egg ; 1 egg ; friedegg 46
+Scrambled eggs ; scrambled egg, eggs scrambled ; 2 eggs ; scrambled 122 ; cup=220
+Egg whites ; egg white ; 1 egg white ; eggwhite 33 ; cup=243
+Two egg omelette ; 2 egg omelet, 2 egg cheese omelette ; 1 omelette (2 eggs) ; egg 100, cheddar 20, butter 7
+Cheese omelette ; omelette, omelet, cheese omelet, egg omelette, 3 egg omelette, 3 egg omelet ; 1 omelette (3 eggs) ; egg 150, cheddar 28, butter 7 ; ; b
+Veggie omelette ; vegetable omelette, veggie omelet, spinach omelette ; 1 omelette (3 eggs) ; egg 150, spinach 30, pepper 40, mushroom 30, oil 7 ; ; b
+Egg white omelette ; egg white omelet ; 1 omelette (5 whites) ; eggwhite 165, spinach 30, pepper 40, oil 5 ; ; b
+Eggs and toast ; egg toast, two eggs and toast, scrambled eggs and toast ; 1 plate (2 eggs, 2 slices) ; scrambled 122, wheatbread 64, butter 5 ; ; b
+Bacon ; bacon strips, crispy bacon, strip of bacon ; 2 slices ; bacon 16
+Turkey bacon ; ; 2 slices ; =70,5,24
+Breakfast sausage ; sausage, sausage link, sausage patty ; 2 links ; sausage 46
+Turkey sausage ; turkey sausage link, chicken sausage ; 2 links ; =110,11,56
+Bacon egg and cheese sandwich ; bacon egg and cheese, bec, bacon egg cheese bagel ; 1 sandwich ; bun 60, friedegg 92, bacon 16, american 21
+Egg and cheese sandwich ; egg sandwich, egg and cheese, breakfast sandwich ; 1 sandwich ; englishmuffin 57, friedegg 92, american 21 ; ; b
+Sausage egg and cheese sandwich ; sausage egg and cheese ; 1 sandwich ; englishmuffin 57, friedegg 46, sausage 45, american 21
+Breakfast burrito ; egg burrito ; 1 burrito ; flourtortilla 70, scrambled 122, cheddar 28, potato 50, salsa 30 ; ; b
+Oats ; dry oats, rolled oats, quick oats ; 1/2 cup dry ; oats 40 ; cup=80
+Oatmeal ; cooked oats, porridge, oat meal, bowl of oatmeal ; 1 cup ; oatmeal 234 ; ; b
+Protein oatmeal ; oatmeal with protein powder, protein oats, proats ; 1 bowl ; oats 50, whey 30, berries 75, water 200 ; ; b
+Oatmeal with banana and peanut butter ; peanut butter oatmeal, banana oatmeal ; 1 bowl ; oats 50, banana 100, peanutbutter 16, water 200 ; ; b
+Overnight oats ; ; 1 jar ; oats 45, milk 120, greek 100, chia 10, berries 50 ; ; b
+Pancakes ; pancake, blueberry pancakes, banana pancakes, buttermilk pancakes ; 3 pancakes ; @Pancakes, plain, prepared from recipe 114 #gluten dairy egg
+Pancakes with syrup ; pancakes and maple syrup ; 3 pancakes ; @Pancakes, plain, prepared from recipe 114, syrup 60, butter 7 #gluten dairy egg
+Protein pancakes ; protein pancake, protein waffles ; 3 pancakes ; egg 50, eggwhite 66, oats 40, banana 60, whey 25 ; ; b
+Waffle ; waffles, belgian waffle ; 1 waffle ; @Waffles, plain, prepared from recipe 75 #gluten dairy egg
+French toast ; ; 2 slices ; @French toast, prepared from recipe, made with low fat (2%) milk 130 #gluten dairy egg
+Avocado toast ; avo toast ; 1 slice ; sourdough 50, avocado 70, oil 3 ; ; b
+Avocado toast with egg ; avocado egg toast, avo toast with egg ; 1 slice ; sourdough 50, avocado 60, egg 50 ; ; b
+Shakshuka ; eggs in tomato sauce, menemen ; 1 bowl (2 eggs) ; egg 100, tomato 200, pepper 60, onion 30, oil 10 ; ; b
+Ful medames ; ful, foul, ful mudammas, foul medames ; 1 cup ; blackbeans 200, oil 10, tomato 30 ; ; b
+Cereal ; bowl of cereal, cereal with milk, cereal and milk ; 1 bowl ; @Cereals ready-to-eat, RALSTON Corn Flakes 40, milk 180 #gluten dairy
+Cheerios ; cheerios with milk ; 1 bowl ; @Cereals ready-to-eat, GENERAL MILLS, CHEERIOS 40, milk 180 #gluten dairy
+Granola ; ; 1/2 cup ; granola 60 ; cup=120
+Greek yogurt ; plain greek yogurt, nonfat greek yogurt, yogurt greek, fage, chobani plain ; 1 cup ; greek 227 ; container=170 ; s
+Flavored Greek yogurt ; vanilla greek yogurt, chobani, strawberry greek yogurt, oikos, strawberry yogurt, peach yogurt, honey greek yogurt, blueberry yogurt ; 1 container ; @Yogurt, Greek, vanilla, nonfat 150 #dairy ; cup=227
+Yogurt ; plain yogurt, laban, dahi, curd ; 1 cup ; yogurt 245
+Yogurt bowl ; greek yogurt bowl, yogurt with granola, yogurt and granola, greek yogurt with granola, yogurt parfait, parfait, greek yogurt with berries and granola ; 1 bowl ; greek 227, berries 75, granola 30, honey 14 ; ; b
+Greek yogurt with berries ; greek yogurt and berries, greek yogurt with fruit, yogurt with berries ; 1 bowl ; greek 227, berries 100 ; ; b s
+Cottage cheese ; ; 1 cup ; cottage 226 ; ; s
+Cottage cheese with fruit ; cottage cheese and fruit, cottage cheese and pineapple, cottage cheese with berries ; 1 bowl ; cottage 200, berries 100 ; ; b s
+Acai bowl ; smoothie bowl ; 1 bowl ; =500,9,400
+Bagel ; plain bagel, everything bagel, blueberry bagel, onion bagel, sesame bagel, cinnamon raisin bagel ; 1 bagel ; bagel 105
+Bagel with cream cheese ; bagel and cream cheese ; 1 bagel ; bagel 105, creamcheese 40
+Bagel with lox ; lox bagel, smoked salmon bagel, bagel with salmon ; 1 bagel ; bagel 105, creamcheese 30, @Fish, salmon, chinook, smoked 57 #fish
+Toast ; bread, white bread, slice of bread, white toast ; 1 slice ; bread 28
+Whole wheat bread ; wheat bread, whole wheat toast, wheat toast, brown bread, whole grain bread ; 1 slice ; wheatbread 32
+Toast with butter ; buttered toast, bread and butter ; 1 slice ; bread 28, butter 7
+Toast with peanut butter ; peanut butter toast ; 1 slice ; wheatbread 32, peanutbutter 24 ; ; b s
+Toast with jam ; jam toast, strawberry jam toast ; 1 slice ; bread 28, butter 5, jam 20
+Sourdough bread ; sourdough, sourdough toast, baguette, french bread ; 1 slice ; sourdough 50
+Garlic bread ; ; 1 slice ; sourdough 40, butter 10
+Pita bread ; pita, arabic bread, khubz ; 1 large pita ; pita 60
+Naan ; naan bread, garlic naan ; 1 naan ; naan 90
+Roti ; chapati, chapatti, phulka ; 1 roti ; @Bread, chapati or roti, plain, commercially prepared 40 #gluten
+Paratha ; plain paratha ; 1 paratha ; @Bread, paratha, whole wheat, commercially prepared, frozen 79 #gluten
+English muffin ; ; 1 muffin ; englishmuffin 57
+Croissant ; ; 1 croissant ; croissant 57
+Flour tortilla ; tortilla, wrap, tortilla wrap ; 1 large (10 inch) ; flourtortilla 70
+Corn tortilla ; ; 1 tortilla ; corntortilla 26
+Cornbread ; corn bread ; 1 piece ; cornbread 65
+Hamburger bun ; burger bun, bun, brioche bun ; 1 bun ; bun 52
+Dinner roll ; bread roll, roll ; 1 roll ; @Rolls, dinner, egg 35 #gluten egg
+Biscuit ; ; 1 biscuit ; @Fast food, biscuit 55 #gluten dairy
+Chicken breast ; chicken, grilled chicken, grilled chicken breast, baked chicken, baked chicken breast, roast chicken, cooked chicken ; 1 breast (6 oz) ; chicken 170 ; cup=140
+Chicken thigh ; chicken thighs, grilled chicken thigh, boneless chicken thigh ; 1 thigh (4 oz) ; thigh 115
+Chicken drumstick ; chicken drumsticks, drumstick ; 1 drumstick ; drumstick 75
+Rotisserie chicken ; ; 1 serving (5 oz) ; thigh 70, chicken 72 ; cup=140, whole=680
+Fried chicken ; crispy chicken, piece of fried chicken ; 1 breast ; friedchicken 140 ; piece=100
+Chicken wings ; wings, buffalo wings, hot wings, chicken wing ; 6 wings ; wing 210
+Chicken tenders ; chicken strips, chicken fingers, tenders, chicken tender ; 3 tenders ; @Fast foods, chicken tenders 135 #meat gluten
+Chicken nuggets ; nuggets, chicken nugget ; 6 nuggets ; @McDONALD'S, Chicken McNUGGETS 96 #meat gluten
+Chicken cutlet ; breaded chicken, chicken schnitzel, chicken milanese ; 1 cutlet ; friedchicken 150
+Turkey breast ; turkey, roast turkey ; 1 serving (5 oz) ; turkey 142
+Ground turkey ; turkey meat ; 4 oz ; gturkey 113
+Deli turkey ; sliced turkey, turkey slices, turkey lunch meat ; 3 slices ; deliturkey 56
+Ham ; sliced ham, deli ham ; 3 slices ; ham 56
+Ground beef ; beef, minced beef, beef mince, 85% ground beef, 80/20 ground beef ; 4 oz ; gbeef 113
+Lean ground beef ; 90% ground beef, 93% ground beef, extra lean ground beef ; 4 oz ; leanbeef 113
+Steak ; sirloin, sirloin steak, beef steak, new york strip, grilled steak ; 1 steak (8 oz) ; steak 227
+Ribeye steak ; ribeye, rib eye ; 1 steak (10 oz) ; ribeye 283
+Flank steak ; skirt steak, carne asada ; 1 serving (5 oz) ; flank 142
+Pot roast ; roast beef dinner ; 1 serving (5 oz) ; chuck 142, potato 100, carrots 60
+Brisket ; beef brisket, smoked brisket ; 1 serving (5 oz) ; @Beef, brisket, flat half, separable lean and fat, trimmed to 1/8" fat, select, cooked, braised 142 #meat beef
+Lamb ; roast lamb, leg of lamb ; 1 serving (5 oz) ; lamb 142
+Pork chop ; pork chops, grilled pork chop ; 1 chop (5 oz) ; porkchop 142
+Pork loin ; pork tenderloin, roast pork ; 1 serving (5 oz) ; porkloin 142
+Pulled pork ; carnitas ; 1 serving (5 oz) ; pulledpork 142
+Salmon ; salmon fillet, baked salmon, grilled salmon ; 1 fillet (6 oz) ; salmon 170
+Tuna ; can of tuna, canned tuna, tuna in water, tuna fish ; 1 can (drained) ; tuna 113
+Tuna salad ; tuna with mayo, tuna mayo ; 1 cup ; tuna 150, mayo 30, onion 20
+Tilapia ; white fish, fish, fish fillet, baked fish, grilled fish ; 1 fillet (5 oz) ; tilapia 142
+Cod ; baked cod, halibut, haddock ; 1 fillet (5 oz) ; cod 142
+Shrimp ; prawns, grilled shrimp ; 1 serving (4 oz) ; shrimp 113 ; x=9
+Fried shrimp ; breaded shrimp ; 1 serving (4 oz) ; @Restaurant, family style, shrimp, breaded and fried 113 #fish shellfish gluten ; x=14
+Fish and chips ; ; 1 plate ; friedfish 200, fries 180
+Fish sticks ; ; 6 sticks ; friedfish 100
+Crab ; crab meat ; 1 serving (4 oz) ; crab 113
+Tofu ; firm tofu ; 1 serving (5 oz) ; tofu 142 ; cup=250
+Tempeh ; ; 1 serving (4 oz) ; tempeh 113
+Veggie burger patty ; veggie patty, garden burger ; 1 patty ; @Veggie burgers or soyburgers, unprepared 70 #soy gluten
+White rice ; rice, basmati rice, jasmine rice, steamed rice, basmati ; 1 cup ; rice 158 ; bowl=237
+Brown rice ; ; 1 cup ; brownrice 195
+Fried rice ; vegetable fried rice, egg fried rice ; 1 cup ; @Restaurant, Chinese, fried rice, without meat 160 #egg soy gluten ; plate=400
+Chicken fried rice ; ; 1 plate ; @Restaurant, Chinese, fried rice, without meat 320, chicken 85 #egg soy gluten
+Spanish rice ; mexican rice ; 1 cup ; @Restaurant, Mexican, spanish rice 160
+Quinoa ; ; 1 cup ; quinoa 185
+Couscous ; ; 1 cup ; couscous 157
+Bulgur ; ; 1 cup ; bulgur 182
+Pasta ; spaghetti, noodles, penne, plain pasta, macaroni, egg noodles, buttered noodles, butter noodles ; 1 cup ; pasta 140 ; bowl=280, plate=280
+Baked potato ; potato, jacket potato, boiled potato ; 1 medium ; potato 173
+Loaded baked potato ; ; 1 large ; potato 299, cheddar 28, sourcream 30, bacon 10, butter 10
+Mashed potatoes ; mashed potato ; 1 cup ; mashed 210
+Roasted potatoes ; roast potatoes, potato wedges, breakfast potatoes, home fries ; 1 cup ; potato 170, oil 10
+Sweet potato ; baked sweet potato, yam ; 1 medium ; sweetpotato 130
+Sweet potato fries ; ; 1 serving ; sweetpotato 120, oil 15
+French fries ; fries, chips and dip fries, medium fries ; 1 medium ; fries 117 ; x=5
+Tater tots ; tots ; 1 serving (10 tots) ; @Potatoes, hash brown, frozen, with butter sauce, prepared 85 ; x=8.5
+Hash browns ; hash brown ; 1 patty ; @Fast foods, potatoes, hash browns, round pieces or patty 55
+Plantains ; fried plantains, maduros, sweet plantains ; 1 serving ; plantain 120
+Corn ; corn on the cob, sweet corn, ear of corn ; 1 ear ; corn 103 ; cup=149
+Black beans ; beans ; 1 cup ; blackbeans 172
+Kidney beans ; pinto beans, red beans ; 1 cup ; kidney 177
+Refried beans ; ; 1 cup ; refried 238
+Baked beans ; ; 1 cup ; @Beans, baked, canned, plain or vegetarian 254
+Rice and beans ; beans and rice ; 1 plate ; rice 200, blackbeans 130, oil 5 ; ; m
+Chickpeas ; garbanzo beans ; 1 cup ; chickpeas 164
+Lentils ; ; 1 cup ; lentils 198
+Edamame ; ; 1 cup ; edamame 155 ; ; s
+Hummus ; ; 2 tbsp ; hummus 30 ; cup=246, container=283
+Hummus and pita ; hummus with pita, pita and hummus ; 1 plate ; hummus 80, pita 60 ; ; s
+Hummus and vegetables ; hummus with carrots, carrots and hummus, veggies and hummus ; 1 plate ; hummus 60, carrots 100, cucumber 60 ; ; s
+Broccoli ; steamed broccoli ; 1 cup ; broccoli 156
+Vegetables ; mixed vegetables, veggies, steamed vegetables, roasted vegetables, veg ; 1 cup ; veg 182
+Green beans ; string beans ; 1 cup ; @Beans, snap, green, cooked, boiled, drained, without salt 125
+Peas ; green peas ; 1 cup ; @Peas, green, cooked, boiled, drained, without salt 160
+Carrots ; carrot, baby carrots ; 1 medium ; carrots 61 ; cup=128
+Spinach ; ; 1 cup ; spinach 30
+Asparagus ; ; 6 spears ; @Asparagus, cooked, boiled, drained 90
+Brussels sprouts ; ; 1 cup ; @Brussels sprouts, cooked, boiled, drained, without salt 156
+Cauliflower ; ; 1 cup ; @Cauliflower, cooked, boiled, drained, without salt 124
+Cucumber ; ; 1 cup ; cucumber 104
+Tomato ; tomatoes ; 1 medium ; tomato 123
+Bell pepper ; peppers, red pepper, green pepper ; 1 medium ; pepper 119
+Mushrooms ; mushroom ; 1 cup ; mushroom 70
+Onion ; ; 1/2 cup ; onion 80
+Avocado ; ; 1 avocado ; avocado 136
+Guacamole ; guac ; 1/4 cup ; avocado 60 ; tbsp=15
+Salsa ; pico de gallo ; 1/4 cup ; salsa 65 ; tbsp=16
+Side salad ; salad, green salad, garden salad, house salad, spinach salad ; 1 bowl ; lettuce 85, tomato 50, cucumber 40, vinaigrette 30
+Caesar salad ; ; 1 bowl ; lettuce 120, caesar 40, parmesan 15, bread 20
+Chicken caesar salad ; caesar salad with chicken, grilled chicken caesar salad ; 1 bowl ; lettuce 140, chicken 140, caesar 40, parmesan 15, bread 20 ; ; m
+Chicken salad ; grilled chicken salad, salad with chicken, salad with grilled chicken ; 1 bowl ; lettuce 120, chicken 140, tomato 60, cucumber 60, vinaigrette 30 ; ; m
+Greek salad ; ; 1 bowl ; lettuce 80, cucumber 80, tomato 80, feta 40, oil 14, onion 20
+Greek salad with chicken ; ; 1 bowl ; lettuce 80, cucumber 80, tomato 80, feta 30, oil 10, chicken 140 ; ; m
+Cobb salad ; ; 1 bowl ; lettuce 140, chicken 110, bacon 16, egg 50, avocado 60, cheddar 28, ranch 30
+Fattoush ; ; 1 bowl ; lettuce 90, tomato 70, cucumber 70, pita 20, oil 14
+Tabbouleh ; tabouli, tabouleh ; 1 cup ; bulgur 60, tomato 80, oil 14, lettuce 30
+Tuna salad bowl ; salad with tuna ; 1 bowl ; lettuce 100, tuna 113, tomato 60, cucumber 60, egg 50, vinaigrette 25 ; ; m
+Lentil salad ; ; 1 bowl ; lentils 200, tomato 60, cucumber 60, onion 20, oil 12 ; ; m
+Chickpea salad ; ; 1 bowl ; chickpeas 164, tomato 80, cucumber 80, oil 12, onion 20 ; ; m
+Quinoa bowl ; quinoa salad, buddha bowl ; 1 bowl ; quinoa 185, chickpeas 100, avocado 50, spinach 40, tomato 50, oil 7 ; ; m
+Coleslaw ; cole slaw ; 1/2 cup ; @Fast foods, coleslaw 99 #egg
+Potato salad ; ; 1 cup ; @Potato salad with egg 250 #egg
+Pasta salad ; ; 1 cup ; pasta 140, vinaigrette 30, tomato 30
+Chicken and rice ; rice and chicken, chicken with rice, chicken rice bowl, chicken and rice bowl ; 1 plate ; chicken 150, rice 200, oil 7 ; ; m
+Chicken rice and broccoli ; chicken broccoli and rice, chicken with rice and broccoli ; 1 plate ; chicken 150, rice 180, broccoli 120, oil 7 ; ; m
+Chicken and vegetables ; chicken with vegetables, chicken and veggies, chicken and broccoli ; 1 plate ; chicken 170, veg 180, oil 10 ; ; m
+Chicken and potatoes ; chicken with potatoes, chicken and potato ; 1 plate ; chicken 170, potato 200, oil 10 ; ; m
+Chicken stir fry ; chicken stir fry with rice, stir fry ; 1 plate ; chicken 140, veg 150, rice 180, soysauce 15, oil 12 ; ; m
+Tofu stir fry ; tofu stir fry with rice, tofu and rice ; 1 plate ; tofu 200, veg 150, rice 160, soysauce 15, oil 10 ; ; m
+Beef and rice ; rice and beef, ground beef and rice, beef rice bowl ; 1 plate ; leanbeef 130, rice 200, onion 30 ; ; m
+Beef stir fry ; beef stir fry with rice ; 1 plate ; flank 130, veg 150, rice 180, soysauce 15, oil 10 ; ; m
+Ground turkey and rice ; turkey and rice, turkey rice bowl ; 1 plate ; gturkey 140, rice 180, pepper 60 ; ; m
+Steak and potatoes ; steak and potato, steak with potatoes ; 1 plate ; steak 170, potato 200, butter 10 ; ; m
+Steak and eggs ; steak and egg ; 1 plate ; steak 170, friedegg 92
+Steak and rice ; steak with rice ; 1 plate ; steak 170, rice 200
+Salmon and rice ; salmon with rice, salmon rice bowl ; 1 plate ; salmon 150, rice 180, cucumber 60 ; ; m
+Salmon and vegetables ; salmon with vegetables, salmon and broccoli, salmon and asparagus ; 1 plate ; salmon 170, broccoli 180, oil 7 ; ; m
+Salmon and potatoes ; salmon with potatoes ; 1 plate ; salmon 150, potato 180, broccoli 100 ; ; m
+Tuna and rice ; tuna with rice ; 1 bowl ; tuna 113, rice 200, mayo 14 ; ; m
+Shrimp and rice ; shrimp with rice ; 1 plate ; shrimp 150, rice 200, oil 10 ; ; m
+Fish and rice ; fish with rice, tilapia and rice ; 1 plate ; tilapia 150, rice 200, oil 7 ; ; m
+Egg fried rice with peas ; ; 1 bowl ; rice 220, egg 100, veg 60, soysauce 12, oil 10 ; ; m
+Lentils and rice ; mujaddara, mujadara, rice and lentils, koshari ; 1 plate ; lentils 180, rice 150, onion 50, oil 12 ; ; m
+Chili ; chili con carne, beef chili, chili with beans ; 1 bowl ; @Restaurant, family style, chili with meat and beans 300 #meat beef ; cup=240
+Turkey chili ; ; 1 bowl ; gturkey 110, kidney 120, tomato 120, onion 30, oil 5 ; ; m
+Beef stew ; stew ; 1 bowl ; chuck 110, potato 120, carrots 60, onion 30, broth 150, oil 7
+Meatloaf ; ; 1 slice ; gbeef 110, bread 15, egg 10, ketchup 20
+Meatballs ; meatball, beef meatballs ; 4 meatballs ; gbeef 105, bread 15, egg 8
+Stuffed peppers ; stuffed pepper ; 1 pepper ; pepper 119, leanbeef 70, rice 70, marinara 60, mozzarella 15
+Shepherds pie ; cottage pie ; 1 plate ; gbeef 110, mashed 200, veg 60
+Chicken pot pie ; pot pie ; 1 pie ; =600,20,280
+Mac and cheese ; macaroni and cheese, mac n cheese, kraft dinner ; 1 cup ; @CRACKER BARREL, macaroni n' cheese 200 #gluten dairy
+Spaghetti with meat sauce ; spaghetti bolognese, pasta bolognese, pasta with meat sauce, spaghetti and meat sauce ; 1 plate ; pasta 220, leanbeef 85, marinara 150, oil 5 ; ; m
+Spaghetti and meatballs ; spaghetti with meatballs ; 1 plate ; pasta 220, gbeef 90, marinara 150, parmesan 8
+Pasta with marinara ; pasta with tomato sauce, spaghetti with tomato sauce, pasta marinara, pasta with red sauce, spaghetti with marinara ; 1 plate ; pasta 220, marinara 130, oil 7, parmesan 8
+Chicken pasta ; pasta with chicken, chicken and pasta, chicken with pasta ; 1 plate ; pasta 200, chicken 130, marinara 120, parmesan 10 ; ; m
+Fettuccine alfredo ; alfredo pasta, pasta alfredo ; 1 plate ; pasta 250, cream 80, butter 20, parmesan 35
+Chicken alfredo ; chicken fettuccine alfredo, chicken alfredo pasta ; 1 plate ; pasta 250, chicken 110, cream 80, butter 15, parmesan 35
+Pesto pasta ; pasta with pesto ; 1 plate ; pasta 220, pesto 55
+Pasta with vodka sauce ; penne alla vodka, vodka pasta, penne vodka ; 1 plate ; pasta 240, marinara 100, cream 45, parmesan 12, oil 5 #alcohol
+Shrimp pasta ; shrimp scampi, pasta with shrimp ; 1 plate ; pasta 200, shrimp 130, oil 14, butter 7 ; ; m
+Tuna pasta ; pasta with tuna ; 1 plate ; pasta 200, tuna 113, marinara 100, oil 7 ; ; m
+Lasagna ; lasagne, meat lasagna ; 1 slice ; @Restaurant, Italian, lasagna with meat 300 #meat beef gluten dairy
+Ravioli ; cheese ravioli ; 1 plate ; @Restaurant, Italian, cheese ravioli with marinara sauce 300 #gluten dairy egg
+Baked ziti ; ziti ; 1 plate ; pasta 220, marinara 100, mozzarella 50, cottage 50
+Gnocchi ; ; 1 plate ; potato 200, bread 50, marinara 100, oil 5
+Risotto ; mushroom risotto ; 1 bowl ; rice 260, butter 14, parmesan 20, mushroom 60, oil 7
+Chicken parmesan ; chicken parm, chicken parmigiana ; 1 piece ; @Restaurant, Italian, chicken parmesan without pasta 250 #meat gluten dairy
+Chicken parmesan with pasta ; chicken parm with pasta, chicken parm and pasta ; 1 plate ; @Restaurant, Italian, chicken parmesan without pasta 250, pasta 180, marinara 60 #meat gluten dairy
+Eggplant parmesan ; eggplant parm ; 1 plate ; eggplant 220, bread 30, oil 20, mozzarella 50, marinara 100
+Pizza ; cheese pizza, slice of pizza, pizza slice ; 1 slice ; pizzacheese 107 ; whole=856
+Pepperoni pizza ; ; 1 slice ; @Fast Food, Pizza Chain, 14" pizza, pepperoni topping, regular crust 111 #meat pork gluten dairy ; whole=888
+Meat lovers pizza ; sausage pizza, supreme pizza ; 1 slice ; @Fast Food, Pizza Chain, 14" pizza, sausage topping, regular crust 125 #meat pork gluten dairy ; whole=1000
+Veggie pizza ; vegetable pizza, margherita pizza ; 1 slice ; pizzacheese 95, veg 25 ; whole=960
+Thin crust pizza ; thin crust cheese pizza, ny pizza ; 1 slice ; @Fast Food, Pizza Chain, 14" pizza, cheese topping, thin crust 76 #gluten dairy ; whole=608
+Deep dish pizza ; chicago pizza ; 1 slice ; @LITTLE CAESARS 14" Cheese Pizza, Large Deep Dish Crust 150 #gluten dairy ; whole=1200
+Frozen pizza ; digiorno ; 1/6 pizza ; @DIGIORNO Pizza, cheese topping, rising crust, frozen, baked 139 #gluten dairy ; whole=834
+Calzone ; ; 1 calzone ; pizzacheese 300, mozzarella 40
+Hamburger ; burger, beef burger, homemade burger, mushroom burger ; 1 burger (4 oz patty) ; bun 52, gbeef 90, lettuce 15, tomato 20, ketchup 15
+Cheeseburger ; burger with cheese ; 1 burger (4 oz patty) ; bun 52, gbeef 90, american 21, lettuce 15, tomato 20, ketchup 15
+Double cheeseburger ; double burger ; 1 burger ; bun 52, gbeef 170, american 42, ketchup 15
+Bacon cheeseburger ; bacon burger ; 1 burger ; bun 60, gbeef 110, american 21, bacon 16, mayo 12
+Turkey burger ; ; 1 burger ; bun 52, gturkey 100, lettuce 15, tomato 20, ketchup 12 ; ; m
+Chicken burger ; grilled chicken sandwich, chicken sandwich grilled, grilled chicken burger ; 1 sandwich ; bun 60, chicken 110, lettuce 15, tomato 20, mayo 12 ; ; m
+Crispy chicken sandwich ; chicken sandwich, fried chicken sandwich, spicy chicken sandwich ; 1 sandwich ; @Fast Foods, crispy chicken filet sandwich, with lettuce and mayonnaise 190 #meat gluten egg
+Veggie burger ; plant based burger, impossible burger, beyond burger ; 1 burger ; bun 52, @Veggie burgers or soyburgers, unprepared 90, lettuce 15, tomato 20, ketchup 15 #soy gluten
+Hot dog ; hotdog, hot dog with bun, glizzy ; 1 hot dog ; bun 43, hotdog 49, ketchup 10
+Corn dog ; ; 1 corn dog ; @Corn dogs, frozen, prepared 78 #meat pork gluten egg
+Philly cheesesteak ; cheesesteak, cheese steak ; 1 sandwich ; sourdough 110, steak 140, american 42, onion 40, oil 10
+Chopped cheese ; ; 1 sandwich ; sourdough 100, gbeef 130, american 42, mayo 14, lettuce 20
+Sloppy joe ; ; 1 sandwich ; bun 52, gbeef 90, ketchup 45
+BBQ pulled pork sandwich ; pulled pork sandwich ; 1 sandwich ; bun 60, pulledpork 110, bbq 35
+Turkey sandwich ; turkey and cheese sandwich, turkey sub sandwich ; 1 sandwich ; wheatbread 64, deliturkey 85, cheddar 21, lettuce 15, tomato 20, mayo 7 ; ; m
+Ham and cheese sandwich ; ham sandwich ; 1 sandwich ; bread 56, ham 85, american 21, mayo 7
+Chicken salad sandwich ; ; 1 sandwich ; wheatbread 64, chicken 85, mayo 25
+Tuna sandwich ; tuna salad sandwich ; 1 sandwich ; wheatbread 64, tuna 100, mayo 20, lettuce 15 ; ; m
+Tuna melt ; ; 1 sandwich ; wheatbread 64, tuna 100, mayo 20, cheddar 28, butter 7
+Egg salad sandwich ; ; 1 sandwich ; bread 56, egg 100, mayo 20
+BLT ; blt sandwich, bacon lettuce tomato ; 1 sandwich ; bread 56, bacon 32, lettuce 20, tomato 40, mayo 14
+Grilled cheese ; grilled cheese sandwich, cheese toastie ; 1 sandwich ; bread 56, american 42, butter 14
+Peanut butter and jelly sandwich ; pbj, pb and j, peanut butter and jelly, peanut butter jelly, pb j sandwich ; 1 sandwich ; bread 56, peanutbutter 32, jam 20
+Club sandwich ; ; 1 sandwich ; bread 84, deliturkey 85, bacon 16, mayo 20, lettuce 15, tomato 30
+Italian sub ; hoagie, italian sandwich, cold cut sub ; 1 sub (6 inch) ; @SUBWAY, cold cut sub on white bread with lettuce and tomato 220 #meat pork gluten dairy
+Meatball sub ; meatball sandwich ; 1 sub (6 inch) ; @SUBWAY, meatball marinara sub on white bread (no toppings) 209 #meat beef pork gluten dairy
+Chicken wrap ; grilled chicken wrap, chicken caesar wrap ; 1 wrap ; flourtortilla 70, chicken 110, lettuce 30, caesar 20 ; ; m
+Turkey wrap ; ; 1 wrap ; flourtortilla 70, deliturkey 100, cheddar 21, lettuce 30, mayo 10 ; ; m
+Buffalo chicken wrap ; crispy chicken wrap ; 1 wrap ; flourtortilla 70, friedchicken 110, lettuce 30, ranch 25
+Taco ; beef taco, tacos, hard shell taco, soft taco, ground beef taco ; 1 taco ; @Fast foods, taco with beef, cheese and lettuce, soft 99 #meat beef gluten dairy
+Chicken taco ; chicken tacos ; 1 taco ; corntortilla 26, chicken 55, salsa 20, cheddar 7 ; ; m
+Steak taco ; carne asada taco, street taco ; 1 taco ; corntortilla 26, flank 55, onion 10, salsa 15
+Fish taco ; ; 1 taco ; corntortilla 26, tilapia 60, cabbage 20, mayo 7
+Chicken burrito ; burrito, chicken rice burrito ; 1 burrito ; flourtortilla 100, chicken 115, rice 120, blackbeans 85, cheddar 28, salsa 60
+Beef burrito ; steak burrito ; 1 burrito ; flourtortilla 100, flank 115, rice 120, blackbeans 85, cheddar 28, salsa 60
+Bean and cheese burrito ; bean burrito ; 1 burrito ; flourtortilla 70, refried 130, cheddar 35
+Burrito bowl ; chicken burrito bowl, rice bowl ; 1 bowl ; chicken 115, rice 160, blackbeans 100, salsa 80, cheddar 28, lettuce 30 ; ; m
+Steak burrito bowl ; steak bowl ; 1 bowl ; flank 115, rice 160, blackbeans 100, salsa 80, cheddar 28, lettuce 30
+Quesadilla ; cheese quesadilla ; 1 quesadilla ; flourtortilla 70, cheddar 70, oil 5
+Chicken quesadilla ; ; 1 quesadilla ; flourtortilla 70, chicken 85, cheddar 60, oil 5
+Fajitas ; chicken fajitas, chicken fajita ; 1 plate (3 fajitas) ; flourtortilla 105, chicken 150, pepper 80, onion 60, oil 14 ; ; m
+Nachos ; chicken nachos ; 1 plate ; @Fast foods, nachos, with cheese, beans, ground beef, and tomatoes 300 #meat beef dairy
+Enchiladas ; enchilada, chicken enchiladas, cheese enchilada ; 2 enchiladas ; corntortilla 52, chicken 100, cheddar 50, salsa 100, oil 10
+Tamale ; tamales ; 1 tamale ; @Restaurant, Latino, tamale, pork 142 #meat pork
+Empanada ; empanadas, beef empanada ; 1 empanada ; @Restaurant, Latino, empanadas, beef, prepared 89 #meat beef gluten
+Arepa ; ; 1 arepa ; @Restaurant, Latino, arepa (unleavened cornmeal bread) 98
+Pupusa ; pupusas ; 1 pupusa ; @Restaurant, Latino, pupusas con queso (pupusas, cheese) 117 #dairy
+Arroz con pollo ; ; 1 plate ; @Restaurant, Latino, chicken and rice, entree, prepared 350 #meat
+Chips and salsa ; ; 1 serving ; @Tortilla chips, yellow, plain, salted 56, salsa 65
+Chips and guacamole ; chips and guac ; 1 serving ; @Tortilla chips, yellow, plain, salted 56, avocado 80
+Falafel ; falafels ; 4 pieces ; falafel 68
+Falafel sandwich ; falafel wrap, falafel pita ; 1 sandwich ; pita 80, falafel 85, tahini 20, tomato 40, lettuce 20
+Falafel plate ; falafel over rice ; 1 plate ; falafel 85, rice 200, hummus 60, lettuce 60, tahini 20
+Shawarma ; chicken shawarma, chicken shawarma wrap, shawarma wrap, chicken shawarma sandwich, shawarma sandwich ; 1 wrap ; pita 90, thigh 130, tahini 20, cucumber 30, tomato 30, oil 5
+Beef shawarma ; lamb shawarma, beef shawarma wrap ; 1 wrap ; pita 90, flank 100, glamb 30, tahini 20, tomato 40, onion 15
+Shawarma plate ; chicken shawarma plate, chicken shawarma and rice, chicken shawarma with rice ; 1 plate ; thigh 170, rice 200, hummus 50, lettuce 50, tahini 20, oil 5
+Chicken over rice ; halal cart, halal cart chicken over rice, halal cart chicken and rice, chicken and lamb over rice, halal guys, halal platter, lamb over rice ; 1 plate ; thigh 170, rice 280, pita 20, lettuce 50, mayo 30, oil 12
+Gyro ; gyros, lamb gyro ; 1 gyro ; pita 90, glamb 110, tomato 30, onion 15, yogurt 40
+Chicken kebab ; shish tawook, tawook, chicken skewers, chicken kabob ; 2 skewers ; chicken 160, oil 7, pepper 40 ; ; m
+Beef kebab ; kafta, kofta kebab, seekh kebab, kabob, beef kabob ; 2 skewers ; gbeef 85, glamb 55, onion 20
+Chicken kebab plate ; kebab with rice, chicken kabob and rice, shish tawook with rice ; 1 plate ; chicken 160, rice 200, tomato 60, oil 10 ; ; m
+Mandi ; chicken mandi, kabsa, chicken kabsa, machboos, chicken machboos ; 1 plate ; drumstick 170, rice 300, oil 14
+Lamb mandi ; lamb kabsa, mansaf, lamb and rice, lamb with rice, ouzi ; 1 plate ; lamb 160, rice 300, oil 14
+Maqluba ; maqlouba ; 1 plate ; thigh 120, rice 250, eggplant 100, oil 15
+Musakhan ; ; 1 plate ; pita 100, thigh 150, onion 100, oil 25
+Molokhia with rice ; mulukhiyah, molokhia ; 1 plate ; chicken 110, rice 200, spinach 150, oil 10 ; ; m
+Lentil soup ; shorbat adas, adas soup ; 1 bowl ; lentils 180, onion 30, carrots 30, oil 7, water 150 ; ; m
+Dolma ; grape leaves, stuffed grape leaves, warak enab, dolmas ; 6 pieces ; rice 100, oil 14, onion 20, spinach 30
+Kibbeh ; kibbe ; 2 pieces ; gbeef 60, bulgur 60, oil 12
+Manakish ; manoushe, zaatar bread, zaatar manakish, cheese manakish ; 1 piece ; pita 110, oil 15
+Baba ganoush ; baba ghanoush, moutabal ; 1/4 cup ; eggplant 50, tahini 10, oil 3
+Labneh ; labne ; 2 tbsp ; =50,3,30
+Kunafa ; knafeh, kunefe, konafa ; 1 piece ; =450,9,130
+Baklava ; ; 1 piece ; =230,4,55
+Chicken biryani ; biryani ; 1 plate ; thigh 130, rice 280, onion 40, yogurt 30, oil 18
+Lamb biryani ; beef biryani, goat biryani ; 1 plate ; lamb 130, rice 280, onion 40, yogurt 30, oil 18
+Vegetable biryani ; veg biryani ; 1 plate ; rice 280, veg 120, onion 40, oil 18
+Chicken tikka masala ; tikka masala, butter chicken, chicken makhani ; 1 cup ; chicken 120, marinara 60, cream 35, butter 7, onion 20
+Chicken tikka masala with rice ; tikka masala and rice, butter chicken and rice, butter chicken with rice, chicken tikka masala and rice ; 1 plate ; chicken 130, marinara 80, cream 40, butter 8, rice 220
+Chicken curry ; curry ; 1 cup ; thigh 130, onion 50, tomato 50, oil 12
+Chicken curry with rice ; chicken curry and rice, curry and rice, curry with rice ; 1 plate ; thigh 130, onion 50, tomato 50, oil 12, rice 220
+Chicken tikka ; tandoori chicken ; 1 serving (6 pieces) ; chicken 170, yogurt 20, oil 5 ; ; m
+Chicken korma ; korma ; 1 cup ; chicken 120, cream 40, almonds 12, onion 30, oil 7
+Nihari ; beef nihari, haleem ; 1 bowl ; chuck 120, oil 14, onion 30, bread 15, broth 150
+Karahi ; chicken karahi, beef karahi ; 1 cup ; thigh 140, tomato 80, oil 16
+Dal ; daal, dhal, lentil curry, dal tadka ; 1 cup ; lentils 180, onion 20, oil 8 ; ; m
+Dal and rice ; daal and rice, dal with rice, dal chawal ; 1 plate ; lentils 180, rice 200, onion 20, oil 9 ; ; m
+Chana masala ; chickpea curry, chole ; 1 cup ; chickpeas 164, tomato 60, onion 30, oil 10 ; ; m
+Chana masala with rice ; chickpea curry and rice, chickpea curry with rice, chole and rice ; 1 plate ; chickpeas 164, tomato 60, oil 10, rice 180 ; ; m
+Palak paneer ; saag paneer ; 1 cup ; paneer 80, spinach 150, cream 15, oil 10
+Paneer tikka masala ; paneer butter masala, paneer makhani ; 1 cup ; paneer 100, marinara 80, cream 35, butter 7
+Aloo gobi ; ; 1 cup ; potato 100, veg 80, oil 12
+Samosa ; samosas ; 1 samosa ; =260,4,100
+Pakora ; pakoras ; 4 pieces ; =250,6,100
+Dosa ; masala dosa ; 1 dosa ; =330,7,180
+Idli ; idly ; 2 idli ; =120,4,80
+Kimchi ; ; 1/2 cup ; @Cabbage, kimchi 75
+Bibimbap ; ; 1 bowl ; rice 250, flank 80, friedegg 46, veg 120, oil 10
+Bulgogi ; beef bulgogi, korean bbq ; 1 serving (5 oz) ; flank 142, sugar 10, oil 5, soysauce 15
+Bulgogi with rice ; bulgogi and rice, korean bbq bowl ; 1 plate ; flank 142, sugar 10, oil 5, soysauce 15, rice 220
+Korean fried chicken ; ; 6 wings ; wing 230, sugar 20
+Japchae ; ; 1 plate ; =400,10,300
+Teriyaki chicken ; chicken teriyaki ; 1 serving (5 oz) ; thigh 142, teriyaki 40
+Teriyaki chicken bowl ; chicken teriyaki bowl, teriyaki bowl, chicken teriyaki and rice, chicken teriyaki with rice ; 1 bowl ; thigh 142, teriyaki 50, rice 240, veg 60 ; ; m
+Poke bowl ; tuna poke bowl, salmon poke bowl, poke ; 1 bowl ; rawtuna 140, rice 220, avocado 40, cucumber 40, soysauce 15, mayo 14 ; ; m
+Sushi roll ; california roll, sushi, tuna roll, avocado roll ; 8 pieces ; rice 160, crab 40, avocado 30, cucumber 15 ; roll=245, x=30.6
+Salmon roll ; salmon avocado roll, spicy tuna roll, spicy salmon roll ; 8 pieces ; rice 160, @Fish, salmon, Atlantic, farmed, raw 55, avocado 20, mayo 7 #fish ; roll=242, x=30.3
+Specialty sushi roll ; dragon roll, rainbow roll, shrimp tempura roll, philadelphia roll ; 8 pieces ; rice 170, salmon 50, avocado 40, mayo 14, bread 10
+Nigiri ; salmon nigiri, tuna nigiri ; 2 pieces ; rice 40, @Fish, salmon, Atlantic, farmed, raw 32 #fish
+Sashimi ; salmon sashimi, tuna sashimi ; 6 pieces ; @Fish, salmon, Atlantic, farmed, raw 100 #fish ; ; s
+Ramen ; tonkotsu ramen, restaurant ramen, bowl of ramen ; 1 bowl ; eggnoodle 230, pulledpork 60, egg 50, oil 20, broth 400
+Instant ramen ; instant noodles, cup noodles, ramen noodles, top ramen, indomie, maggi ; 1 pack ; ramen 86
+Miso soup ; ; 1 bowl ; =45,3,240
+Udon ; udon noodles, udon soup ; 1 bowl ; pasta 250, broth 300, egg 25, soysauce 15
+Gyoza ; dumplings, potstickers, dumpling, chicken dumplings, pork dumplings ; 6 pieces ; bread 60, pulledpork 55, cabbage 40, oil 7
+Soup dumplings ; xiao long bao ; 6 pieces ; bread 70, pulledpork 65, oil 5
+Bao bun ; bao, pork bun ; 1 bun ; bread 50, pulledpork 35, sugar 5
+Pho ; beef pho ; 1 bowl ; ricenoodle 250, flank 90, broth 500, onion 20 ; ; m
+Banh mi ; ; 1 sandwich ; sourdough 100, pulledpork 85, mayo 18, carrots 40
+Spring rolls ; fresh spring rolls, summer rolls ; 2 rolls ; ricenoodle 100, shrimp 45, lettuce 40
+Pad thai ; chicken pad thai, shrimp pad thai ; 1 plate ; ricenoodle 300, chicken 80, egg 50, peanuts 20, oil 20, sugar 20
+Pad see ew ; drunken noodles ; 1 plate ; ricenoodle 320, chicken 90, egg 50, broccoli 60, oil 22, sugar 10
+Thai curry ; green curry, red curry, panang curry, yellow curry ; 1 cup ; chicken 90, coconutmilk 120, veg 50, oil 5
+Thai curry with rice ; green curry with rice, red curry and rice, red curry with rice, green curry and rice ; 1 plate ; chicken 100, coconutmilk 130, veg 60, oil 5, rice 220
+Orange chicken ; ; 1 cup ; @Restaurant, Chinese, orange chicken 200 #meat gluten soy egg
+General Tso's chicken ; general tso chicken, general tsos, general tsos chicken ; 1 cup ; @Restaurant, Chinese, general tso's chicken 200 #meat gluten soy egg
+Sesame chicken ; ; 1 cup ; @Restaurant, Chinese, sesame chicken 200 #meat gluten soy egg sesame
+Kung pao chicken ; ; 1 cup ; @Restaurant, Chinese, kung pao chicken 200 #meat soy gluten nuts
+Sweet and sour chicken ; ; 1 cup ; @Restaurant, Chinese, sweet and sour chicken 200 #meat gluten soy
+Beef and broccoli ; beef with broccoli, beef broccoli ; 1 cup ; flank 110, broccoli 100, soysauce 15, oil 8
+Lo mein ; chow mein, vegetable lo mein, chicken lo mein, beef lo mein, chicken chow mein ; 1 plate ; @Restaurant, Chinese, vegetable lo mein, without meat 300, chicken 60 #gluten soy egg
+Egg roll ; egg rolls ; 1 roll ; @Restaurant, Chinese, egg rolls, assorted 89 #meat pork gluten egg
+Mapo tofu ; ; 1 cup ; tofu 180, @Pork, fresh, ground, cooked 40, oil 12 #meat pork
+Jollof rice ; jollof ; 1 cup ; rice 170, tomato 50, oil 10
+Jollof rice with chicken ; jollof and chicken, jollof rice and chicken ; 1 plate ; rice 260, tomato 70, oil 15, drumstick 150
+Egusi soup ; ; 1 cup ; =400,20,250
+Fufu ; ; 1 ball ; =330,3,240
+Injera ; ; 1 piece ; =160,5,110
+Doro wat ; ; 1 cup ; thigh 120, egg 50, onion 80, butter 14
+Jerk chicken ; ; 1 serving (6 oz) ; thigh 170
+Curry goat ; goat curry ; 1 cup ; @Game meat, goat, cooked, roasted 130, onion 40, oil 12 #meat
+Rice and peas ; ; 1 cup ; rice 130, kidney 50, coconutmilk 20
+Beef patty ; jamaican patty, jamaican beef patty ; 1 patty ; =350,12,140
+Chicken noodle soup ; chicken soup ; 1 bowl ; chicken 60, eggnoodle 80, carrots 30, broth 250
+Tomato soup ; ; 1 bowl ; tomato 250, cream 20, butter 5
+Minestrone ; vegetable soup ; 1 bowl ; @Soup, minestrone, canned, chunky, ready-to-serve 350 #gluten ; cup=240
+Clam chowder ; ; 1 bowl ; @Soup, clam chowder, new england, canned, ready-to-serve 350 #fish shellfish dairy gluten ; cup=240
+Broccoli cheddar soup ; ; 1 bowl ; broccoli 100, cheddar 45, cream 40, milk 120, carrots 20
+Schnitzel ; pork schnitzel ; 1 piece ; porkchop 130, bread 25, egg 10, oil 15
+Pierogi ; pierogies ; 5 pierogi ; @Dumpling, potato- or cheese-filled, frozen 190, butter 7 #gluten dairy
+Moussaka ; ; 1 slice ; eggplant 120, glamb 70, milk 60, potato 50, oil 12
+Paella ; ; 1 plate ; rice 280, shrimp 70, chicken 60, pepper 40, oil 15
+Apple ; ; 1 medium ; apple 182 ; ; s
+Banana ; bananas ; 1 medium ; banana 118 ; ; s
+Orange ; clementine, mandarin, tangerine ; 1 medium ; @Oranges, raw, all commercial varieties 131
+Grapes ; grape ; 1 cup ; @Grapes, red or green (European type 151 ; x=5
+Strawberries ; strawberry ; 1 cup ; strawberries 152 ; x=12
+Blueberries ; blueberry, berries, mixed berries ; 1 cup ; berries 148 ; x=1.4
+Raspberries ; raspberry, blackberries ; 1 cup ; @Raspberries, raw 123 ; x=2
+Mango ; ; 1 cup ; mango 165 ; x=330
+Pineapple ; ; 1 cup ; @Pineapple, raw, all varieties 165
+Watermelon ; ; 1 cup ; @Watermelon, raw 152 ; slice=286
+Peach ; nectarine ; 1 medium ; @Peaches, yellow, raw 150
+Pear ; ; 1 medium ; @Pears, raw 178
+Kiwi ; ; 1 kiwi ; @Kiwifruit, green, raw 69
+Cherries ; cherry ; 1 cup ; @Cherries, sweet, raw 138 ; x=8
+Fruit salad ; fruit, bowl of fruit, mixed fruit, fruit bowl, fruit cup ; 1 cup ; apple 40, berries 40, mango 40, strawberries 40
+Dates ; date, medjool dates, medjool date ; 1 date ; @Dates, medjool 24
+Raisins ; dried fruit ; 1/4 cup ; @Raisins, seeded 40
+Peanut butter ; pb ; 2 tbsp ; peanutbutter 32
+Almond butter ; ; 2 tbsp ; almondbutter 32
+Apple with peanut butter ; apple and peanut butter ; 1 apple ; apple 182, peanutbutter 32 ; ; s
+Banana with peanut butter ; banana and peanut butter ; 1 banana ; banana 118, peanutbutter 32 ; ; s
+Almonds ; almond ; 1 handful (1 oz) ; almonds 28 ; x=1.2, cup=143 ; s
+Mixed nuts ; nuts, cashews, cashew, pistachios, walnuts ; 1 handful (1 oz) ; @Nuts, mixed nuts, dry roasted, with peanuts, with salt added 28 #nuts ; x=1.5, cup=137 ; s
+Peanuts ; ; 1 handful (1 oz) ; peanuts 28 ; x=0.8, cup=146
+Trail mix ; ; 1/4 cup ; @Snacks, trail mix, regular 38 #nuts
+Chia seeds ; ; 1 tbsp ; chia 12
+Sunflower seeds ; pumpkin seeds, seeds ; 1/4 cup ; @Seeds, pumpkin and squash seed kernels, roasted, with salt 32
+Protein shake ; whey protein, protein powder, whey shake, protein shake with water, whey, scoop of protein, protein ; 1 scoop ; whey 31 ; ; s
+Protein shake with milk ; whey with milk, protein powder with milk ; 1 shake ; whey 31, milk 300 ; ; s
+Protein shake with banana ; protein smoothie, banana protein shake, protein shake with banana and milk ; 1 shake ; whey 31, milk 240, banana 118 ; ; b s
+Mass gainer shake ; mass gainer ; 1 serving ; =1250,50,330
+Bottled protein shake ; fairlife protein shake, premier protein, core power, fairlife shake, premier protein shake, chocolate protein shake, vanilla protein shake, muscle milk, ready to drink protein shake ; 1 bottle ; =160,30,340
+Fruit smoothie ; smoothie, strawberry banana smoothie, strawberry smoothie, mango smoothie, banana smoothie, berry smoothie ; 1 smoothie (16 oz) ; banana 118, strawberries 120, yogurt 120, milk 120
+Protein bar ; quest bar, protein cookie ; 1 bar ; =210,20,60
+Clif bar ; ; 1 bar ; @Snacks, CLIF BAR, mixed flavors 68 #soy nuts
+Granola bar ; nature valley bar, kind bar, cereal bar ; 1 bar ; @Snacks, granola bars, hard, plain 28 #nuts
+Rice cakes ; rice cake ; 1 rice cake ; @Snacks, rice cakes, brown rice, multigrain 9
+Beef jerky ; jerky ; 1 oz ; @Snacks, beef jerky, chopped and formed 28 #meat beef soy
+String cheese ; cheese stick ; 1 stick ; mozzarella 28 ; ; s
+Cheese ; cheddar cheese, cheddar, slice of cheese, mozzarella, shredded cheese, swiss cheese, provolone ; 1 slice ; cheddar 28 ; cup=113
+Feta cheese ; feta ; 1/4 cup ; feta 38
+Halloumi ; halloumi cheese ; 1 serving (2 slices) ; =180,12,56
+Parmesan ; parmesan cheese ; 1 tbsp ; parmesan 5
+Cream cheese ; ; 2 tbsp ; creamcheese 30
+Butter ; margarine ; 1 tbsp ; butter 14 ; stick=113, cup=227
+Olive oil ; oil, cooking oil, vegetable oil, avocado oil ; 1 tbsp ; oil 14
+Ghee ; ; 1 tbsp ; @Butter, Clarified butter (ghee) 13 #dairy
+Mayonnaise ; mayo, aioli ; 1 tbsp ; mayo 14
+Ranch dressing ; ranch ; 2 tbsp ; ranch 30
+Caesar dressing ; ; 2 tbsp ; caesar 30
+Salad dressing ; dressing, italian dressing, vinaigrette, balsamic vinaigrette ; 2 tbsp ; vinaigrette 30
+Ketchup ; ; 1 tbsp ; ketchup 17
+Mustard ; ; 1 tbsp ; @Mustard, prepared, yellow 15
+Barbecue sauce ; bbq sauce, bbq ; 2 tbsp ; bbq 34
+Hot sauce ; sriracha, buffalo sauce ; 1 tbsp ; @Sauce, ready-to-serve, pepper or hot 15
+Soy sauce ; ; 1 tbsp ; soysauce 16
+Teriyaki sauce ; ; 2 tbsp ; teriyaki 36
+Marinara sauce ; marinara, tomato sauce, pasta sauce ; 1/2 cup ; marinara 130
+Tahini ; tahini sauce ; 1 tbsp ; tahini 15
+Tzatziki ; garlic sauce, white sauce ; 2 tbsp ; yogurt 25, mayo 5
+Sour cream ; ; 2 tbsp ; sourcream 24
+Gravy ; ; 1/4 cup ; =30,1,60
+Honey ; ; 1 tbsp ; honey 21
+Sugar ; ; 1 tsp ; sugar 4
+Maple syrup ; syrup ; 2 tbsp ; syrup 40
+Jam ; jelly ; 1 tbsp ; jam 20
+Nutella ; hazelnut spread ; 2 tbsp ; =200,2,37
+Potato chips ; chips, crisps, lays, pringles ; 1 small bag (1 oz) ; @Snacks, potato chips, plain, salted 28 ; x=2, bag=28, handful=20
+Tortilla chips ; ; 1 serving (1 oz) ; @Tortilla chips, yellow, plain, salted 28 ; x=2.3, handful=20
+Doritos ; cheetos, takis, hot cheetos ; 1 small bag (1 oz) ; @Snacks, tortilla chips, nacho cheese 28 #dairy ; x=2.5, bag=28
+Pretzels ; ; 1 serving (1 oz) ; @Snacks, pretzels, hard, plain, salted 28 #gluten ; x=1.5
+Soft pretzel ; auntie annes pretzel ; 1 pretzel ; =340,10,120
+Popcorn ; ; 3 cups ; @Snacks, popcorn, air-popped 24 ; bag=80
+Movie popcorn ; buttered popcorn, movie theater popcorn ; 1 medium ; =800,10,150
+Crackers ; saltines, ritz crackers, ritz, cracker ; 5 crackers ; @Crackers, saltines (includes oyster, soda, soup) 16 #gluten
+Goldfish crackers ; goldfish ; 1 serving (55 pieces) ; @Pepperidge Farm, Goldfish, Baked Snack Crackers, Cheddar 30 #gluten dairy
+Onion rings ; ; 1 serving ; @Fast foods, onion rings, breaded and fried 91 #gluten ; x=12
+Mozzarella sticks ; fried mozzarella sticks ; 4 sticks ; @Restaurant, family style, fried mozzarella sticks 120 #gluten dairy egg
+Dark chocolate ; ; 1 oz ; @Chocolate, dark, 70-85% cacao solids 28 ; square=10
+Milk chocolate ; chocolate, chocolate bar, hershey bar, hersheys ; 1 bar ; @Candies, milk chocolate 43 #dairy ; x=10
+Snickers ; candy bar, snickers bar, twix, mars bar ; 1 bar ; @Candies, MARS SNACKFOOD US, SNICKERS Bar 52 #dairy nuts egg
+M&Ms ; m and m ; 1 pack ; =240,2,48
+Kit Kat ; ; 1 bar ; @Candies, KIT KAT Wafer Bar 42 #dairy gluten
+Reese's cups ; reeses, reeses cup, peanut butter cup, peanut butter cups, reeses cups ; 2 cups ; @Candies, REESE'S Peanut Butter Cups 42 #dairy nuts
+Gummy candy ; gummies, gummy bears, sour patch kids, candy ; 1 handful (1.5 oz) ; =140,2,42
+Chocolate chip cookie ; cookie, cookies, chocolate chip cookies, sugar cookie, peanut butter cookie, oatmeal raisin cookie ; 1 cookie ; @Cookies, chocolate chip, refrigerated dough, baked 30 #gluten dairy egg
+Large bakery cookie ; levain cookie ; 1 cookie ; =550,7,130
+Oreo ; oreos ; 3 cookies ; =160,1,34
+Brownie ; brownies ; 1 brownie ; @Cookies, brownies, commercially prepared 56 #gluten egg dairy
+Donut ; doughnut, glazed donut, donuts, glazed doughnut ; 1 donut ; @Doughnuts, yeast-leavened, glazed, enriched (includes honey buns) 60 #gluten dairy egg
+Muffin ; blueberry muffin, chocolate chip muffin, banana muffin ; 1 large ; =450,7,125
+Banana bread ; ; 1 slice ; =200,3,60
+Cinnamon roll ; cinnabon ; 1 roll ; =600,9,160
+Cake ; chocolate cake, birthday cake, slice of cake, carrot cake, ice cream cake ; 1 slice ; @Cake, yellow, commercially prepared, with chocolate frosting, in-store bakery 90 #gluten dairy egg
+Cupcake ; ; 1 cupcake ; @Cake, yellow, commercially prepared, with chocolate frosting, in-store bakery 70 #gluten dairy egg
+Cheesecake ; cheese cake ; 1 slice ; @Cake, cheesecake, commercially prepared 125 #gluten dairy egg
+Apple pie ; pie, cherry pie, blueberry pie, sweet potato pie ; 1 slice ; @Pie, apple, commercially prepared, enriched flour 125 #gluten
+Ice cream ; vanilla ice cream, chocolate ice cream, ice cream cone, peanut butter ice cream, strawberry ice cream, mint chocolate chip ice cream, cookies and cream ice cream ; 1/2 cup ; @Ice creams, vanilla 66 #dairy ; scoop=66, pint=265, bowl=200
+Frozen yogurt ; froyo ; 1 cup ; =220,6,170
+Milkshake ; shake, chocolate milkshake, vanilla shake ; 1 medium (16 oz) ; @BURGER KING, Vanilla Shake 330 #dairy
+Rice pudding ; arroz con leche, kheer ; 1 cup ; @Restaurant, Latino, arroz con leche (rice pudding) 220 #dairy
+Tiramisu ; ; 1 slice ; =450,7,140
+Water ; sparkling water, seltzer, la croix, ice water ; 1 glass ; water 240
+Black coffee ; coffee, americano, iced coffee, cold brew ; 1 cup ; @Beverages, coffee, brewed, prepared with tap water 240
+Coffee with milk ; coffee with cream, coffee and milk, coffee with half and half, coffee with oat milk, coffee with almond milk, coffee with creamer, iced coffee with milk ; 1 cup ; @Beverages, coffee, brewed, prepared with tap water 240, half 30
+Coffee with milk and sugar ; coffee with cream and sugar, coffee with sugar and milk ; 1 cup ; @Beverages, coffee, brewed, prepared with tap water 240, half 30, sugar 8
+Latte ; cafe latte, iced latte, caffe latte ; 1 medium (16 oz) ; milk 350, @Beverages, coffee, brewed, prepared with tap water 60
+Cappuccino ; flat white, cortado ; 1 medium ; milk 220, @Beverages, coffee, brewed, prepared with tap water 60
+Vanilla latte ; flavored latte, caramel latte, pumpkin spice latte, mocha, caramel macchiato ; 1 medium (16 oz) ; milk 340, sugar 30
+Oat milk latte ; oat latte, iced oat milk latte ; 1 medium (16 oz) ; =190,4,450
+Matcha latte ; matcha, iced matcha latte ; 1 medium (16 oz) ; milk 340, sugar 20
+Chai latte ; chai, masala chai, karak, karak chai ; 1 cup ; milk 160, sugar 14
+Frappuccino ; caramel frappuccino, frappe ; 1 medium (16 oz) ; =380,4,450
+Tea ; green tea, black tea, herbal tea, mint tea, unsweetened tea ; 1 cup ; water 240
+Sweet tea ; iced tea, arizona, tea with sugar ; 1 cup ; =90,0,240
+Bubble tea ; boba, boba tea, milk tea, milk tea with boba, boba milk tea, bubble milk tea, taro milk tea, thai tea ; 1 medium (16 oz) ; =350,2,480
+Hot chocolate ; hot cocoa ; 1 cup ; milk 240, sugar 20
+Milk ; 2% milk, glass of milk, reduced fat milk ; 1 cup ; milk 244
+Whole milk ; ; 1 cup ; wholemilk 244
+Skim milk ; fat free milk, nonfat milk, 1% milk ; 1 cup ; @Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) 245 #dairy
+Fairlife milk ; protein milk, ultra filtered milk ; 1 cup ; =120,13,240
+Chocolate milk ; ; 1 cup ; =190,8,250
+Almond milk ; unsweetened almond milk ; 1 cup ; @Beverages, almond milk, unsweetened, shelf stable 240 #nuts
+Oat milk ; ; 1 cup ; =120,3,240
+Soy milk ; ; 1 cup ; @Soymilk (all flavors), unsweetened, with added calcium 243 #soy
+Orange juice ; oj ; 1 cup ; @Orange juice, canned, unsweetened 249
+Apple juice ; juice, cranberry juice, grape juice ; 1 cup ; =115,0,248
+Lemonade ; ; 1 cup ; =110,0,248
+Soda ; coke, cola, pepsi, sprite, coca cola, dr pepper, fanta, can of coke, pop, 7 up, ginger ale, root beer, mountain dew, orange soda, grape soda ; 1 can (12 oz) ; @Beverages, carbonated, cola, regular 368 ; bottle=613, cup=248
+Diet soda ; diet coke, coke zero, diet pepsi, coke zero sugar, zero sugar soda, sprite zero ; 1 can (12 oz) ; water 355 ; cup=240
+Gatorade ; sports drink, powerade ; 1 bottle (20 oz) ; =140,0,591 ; cup=240
+Gatorade Zero ; powerade zero ; 1 bottle (20 oz) ; =10,0,591
+Red Bull ; energy drink ; 1 can (8.4 oz) ; @Beverages, Energy drink, RED BULL 258
+Monster energy ; monster ; 1 can (16 oz) ; @Beverages, Energy Drink, Monster, fortified 480
+Sugar free energy drink ; celsius, sugar free red bull, monster zero, white monster, monster ultra, zero sugar energy drink ; 1 can (12 oz) ; =10,0,355
+Coconut water ; ; 1 cup ; =45,1,240
+Beer ; ; 1 can (12 oz) ; @Alcoholic beverage, beer, regular, all 356 #alcohol ; pint=475
+Light beer ; ; 1 can (12 oz) ; @Alcoholic beverage, beer, light 354 #alcohol
+Wine ; red wine, white wine, glass of wine ; 1 glass (5 oz) ; @Alcoholic beverage, wine, table, red 147 #alcohol
+Liquor ; vodka, whiskey, tequila, rum, gin, shot of vodka, shot of tequila ; 1 shot (1.5 oz) ; @Alcoholic beverage, distilled, vodka, 80 proof 42 #alcohol
+Hard seltzer ; white claw, truly ; 1 can (12 oz) ; =100,0,355
+Margarita ; cocktail, mixed drink ; 1 drink ; =280,0,240
+# added after testing: common foods people typed that were missing or read as something else
+Chicken gyro ; ; 1 gyro ; pita 90, chicken 110, tomato 30, onion 15, yogurt 40, oil 7
+Doner kebab ; doner, chicken doner ; 1 wrap ; =620,34,340 #meat gluten
+Chicken pho ; ; 1 bowl ; ricenoodle 250, chicken 90, broth 500, onion 20
+Shrimp taco ; ; 1 taco ; corntortilla 26, shrimp 60, cabbage 20, mayo 7
+Lamb curry ; ; 1 cup ; lamb 120, onion 40, tomato 50, oil 10, yogurt 20 ; cup=240
+Crab cake ; crab cakes ; 1 cake ; =160,11,85 #shellfish fish egg gluten
+Cauliflower rice ; ; 1 cup ; =30,2,110
+Shrimp cocktail ; ; 1 serving (6 shrimp) ; =120,18,130 #shellfish fish
+Chocolate donut ; chocolate frosted donut ; 1 donut ; =270,4,65 #gluten dairy egg
+Honey nut cheerios ; ; 1 cup, dry ; =140,3,37 #gluten nuts honey
+Strawberry milkshake ; ; 1 medium (16 oz) ; =560,12,400 #dairy
+Pop tarts ; pop tart ; 2 pastries ; =370,4,96 #gluten
+Baby back ribs ; ribs, bbq ribs, pork ribs, spare ribs ; 4 ribs ; =500,34,200 #meat pork
+Rack of ribs ; full rack of ribs ; 1 full rack ; =1500,100,600 #meat pork
+Half rack of ribs ; ; 1 half rack ; =750,50,300 #meat pork
+Elote ; mexican street corn, street corn ; 1 ear ; =300,7,190 #dairy egg
+Churro ; churros ; 1 churro ; =230,3,65 #gluten
+Lobster ; lobster tail ; 1 tail (5 oz) ; =130,27,145 #shellfish fish
+Lobster roll ; ; 1 roll ; =440,24,210 #shellfish fish gluten egg
+Calamari ; fried calamari ; 1 appetizer ; =450,24,200 #shellfish fish gluten
+Pumpkin pie ; ; 1 slice ; =320,6,150 #gluten dairy egg
+Pecan pie ; ; 1 slice ; =500,6,130 #gluten nuts dairy egg
+Gumbo ; ; 1 bowl ; =420,25,360 #meat shellfish gluten
+Grits ; ; 1 cup ; =180,4,240
+Shrimp and grits ; ; 1 plate ; =560,30,400 #shellfish fish dairy
+Chicken katsu ; katsu, tonkatsu ; 1 cutlet ; =430,32,180 #meat gluten egg
+Chicken katsu curry ; katsu curry ; 1 plate ; =900,38,600 #meat gluten egg
+Wonton soup ; ; 1 bowl ; =220,13,400 #meat gluten
+Crab rangoon ; crab rangoons ; 4 pieces ; =300,7,90 #shellfish fish dairy gluten
+Lumpia ; ; 3 pieces ; =300,10,105 #meat pork gluten
+Dal makhani ; ; 1 cup ; =330,13,240 #dairy
+Aloo paratha ; ; 1 paratha ; =300,6,130 #gluten
+Gulab jamun ; ; 2 pieces ; =300,4,100 #dairy gluten
+Mango lassi ; lassi ; 1 glass (12 oz) ; =260,8,350 #dairy
+Lahmacun ; ; 1 piece ; =280,12,140 #meat gluten
+Borek ; burek ; 1 piece ; =350,11,130 #gluten dairy
+Simit ; ; 1 simit ; =330,10,110 #gluten sesame
+Ayran ; doogh ; 1 glass (8 oz) ; =70,4,240 #dairy
+Manti ; ; 1 plate ; =520,25,320 #meat gluten dairy
+Mochi ; mochi ice cream ; 1 piece ; =100,1,43 #dairy
+Latke ; latkes, potato pancake ; 1 latke ; =150,3,70 #egg gluten
+Corona ; modelo, heineken, budweiser ; 1 bottle (12 oz) ; =148,1,355 #alcohol gluten
+Bud light ; coors light, miller light, michelob ultra ; 1 can (12 oz) ; =105,1,355 #alcohol gluten
+Chicken leg ; chicken leg quarter ; 1 leg (thigh and drumstick) ; =290,29,140 #meat
+Chicken and waffles ; ; 1 plate ; =900,38,380 #meat gluten dairy egg
+Biscuits and gravy ; ; 1 plate (2 biscuits) ; =560,14,300 #meat pork gluten dairy
+Birria taco ; ; 1 taco ; =230,15,110 #meat beef dairy
+Potato roll ; ; 1 roll ; =130,5,53 #gluten
+Pound cake ; ; 1 slice ; =320,4,85 #gluten dairy egg
+Skittles ; starburst ; 1 bag (2 oz) ; =230,0,60
+Almond croissant ; chocolate croissant, ham and cheese croissant ; 1 croissant ; =420,9,105 #gluten dairy egg nuts
+Cheese fries ; ; 1 order ; =560,14,220 #dairy
+Chili cheese fries ; ; 1 order ; =750,24,340 #dairy meat
+Sausage biscuit ; ; 1 biscuit ; =460,12,120 #meat pork gluten dairy
+Shrimp burrito ; ; 1 burrito ; =780,36,440 #shellfish fish gluten dairy
+Carne asada burrito ; ; 1 burrito ; =850,42,440 #meat beef gluten dairy
+Salmon salad ; steak salad, shrimp salad bowl ; 1 bowl ; =450,34,350
+BBQ chicken ; ; 1 breast ; =330,43,190 #meat
+Arizona iced tea ; ; 1 can (23 oz) ; =250,0,680
+Honey mustard ; ; 2 tbsp ; =120,0,30 #honey egg
+Honey walnut shrimp ; ; 1 cup ; =430,17,200 #shellfish fish nuts honey dairy
+Mango sticky rice ; ; 1 plate ; =420,5,250
+Cheese naan ; ; 1 piece ; =380,13,120 #gluten dairy
+Kofte ; kofta ; 4 pieces ; =320,24,130 #meat beef
+Jello ; ; 1/2 cup ; =80,2,135
+Espresso ; espresso shot ; 1 shot ; =3,0,30 ; shot=30
